@@ -10,7 +10,7 @@ import org.testng.annotations.Test;
 
 public class CrossBrowser {
 	
-	WebDriver driver; //interface
+	WebDriver driver; //interface1
 	
 	@Parameters("browser")
 	@BeforeTest
