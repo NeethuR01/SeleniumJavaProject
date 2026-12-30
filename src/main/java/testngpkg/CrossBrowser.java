@@ -15,7 +15,8 @@ public class CrossBrowser {
 	@Parameters("browser")
 	@BeforeTest
 	public void setUp(String browser) {
-		if(browser.equalsIgnoreCase("chrome")) {
+		if(browser.equalsIgnoreCase("chrome")
+				) {
 			driver=new ChromeDriver();
 		}
 		 if(browser.equalsIgnoreCase("edge")) {
